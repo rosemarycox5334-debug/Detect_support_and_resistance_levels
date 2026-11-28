@@ -1,6 +1,6 @@
-﻿# Density Levels · DENSITY SR
+# Density Levels · DENSITY SR
 
-**交流 QQ 群：922829084**
+**交流 QQ 群：1063897401**
 
 > **基于 K 线（蜡烛图）数据自动检测支撑位与阻力位，适用于任意品种：股票、期货、外汇、加密货币等——只要有 K 线就能用。**
 
